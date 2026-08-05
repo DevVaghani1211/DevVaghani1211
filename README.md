@@ -15,7 +15,7 @@
 # Hi there, I'm Dev Vaghani 👋
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/bea7769e-cd87-495f-ad0e-04ddfbb73091" width="400"><br>
 
-### AI Engineer | 3rd Year CS Student | Problem Solver
+### AI Engineer | 4th Year CS Student | Problem Solver
 
 I am a passionate **Computer Science Engineering student** based in India, dedicated to building intelligent systems that bridge the gap between complex data and human-centric solutions. With a strong foundation in **Deep Learning** and **Data Structures**, I focus on developing scalable AI products and exploring the frontiers of Generative AI.
 
