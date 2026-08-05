@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=AI+Engineer+In+The+Making;3rd+Year+CS+Undergrad;Generative+AI+%26+RAG+Specialist;LeetCode+Top+1%25+Contestant" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=AI+Engineer+In+The+Making;4th+Year+CS+Undergrad;Generative+AI+%26+RAG+Specialist;LeetCode+Top+1%25+Contestant" alt="Typing SVG" />
 </p>
 
 <p align="center">
